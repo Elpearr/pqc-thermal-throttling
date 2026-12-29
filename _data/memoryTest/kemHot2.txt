@@ -1,0 +1,14 @@
+# started on Tue Dec 29 19:35:23 2026
+
+
+ Performance counter stats for 'taskset -c 3 /home/elpear/liboqs/build/tests/speed_kem ML-KEM-768' (5 runs):
+
+    12,181,896,638      cycles                                                                  ( +-  0.64% )
+    20,971,768,695      r08                                                                     ( +-  0.57% )
+     4,606,468,512      r04                                                                     ( +-  0.57% )
+        34,095,811      r03                                                                     ( +-  6.92% )
+       137,301,162      r16                                                                     ( +-  5.07% )
+            96,690      r17                                                                     ( +-  0.65% )
+
+           9.01986 +- 0.00122 seconds time elapsed  ( +-  0.01% )
+

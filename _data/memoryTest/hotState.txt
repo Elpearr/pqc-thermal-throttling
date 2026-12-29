@@ -1,0 +1,6 @@
+start 18:46:57 temp=40.4'C frequency(48)=900228544 throttled=0x0
+warm 19:06:57 temp=76.9'C frequency(48)=1800457088 throttled=0x0
+afterKem 19:07:42 temp=83.2'C frequency(48)=1726417920 throttled=0x80008
+afterDsa 19:08:27 temp=83.2'C frequency(48)=1726417920 throttled=0x80008
+afterSlh 19:09:13 temp=82.3'C frequency(48)=1726417920 throttled=0x80008
+done

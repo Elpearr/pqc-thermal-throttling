@@ -1,0 +1,14 @@
+# started on Tue Dec 29 18:28:34 2026
+
+
+ Performance counter stats for 'taskset -c 3 /home/elpear/liboqs/build/tests/speed_sig SLH_DSA_PURE_SHAKE_128F' (5 runs):
+
+    16,447,346,231      cycles                                                                  ( +-  0.03% )
+    28,326,789,117      r08                                                                     ( +-  0.03% )
+     6,205,982,744      r04                                                                     ( +-  0.02% )
+           482,113      r03                                                                     ( +-  2.21% )
+         2,148,228      r16                                                                     ( +-  0.98% )
+            99,754      r17                                                                     ( +-  3.41% )
+
+           9.14228 +- 0.00139 seconds time elapsed  ( +-  0.02% )
+

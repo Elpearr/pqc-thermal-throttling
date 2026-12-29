@@ -1,0 +1,115 @@
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 19:36:53
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+SLH_DSA_PURE_SHAKE_128F              |            |                |                 |            |                           |           
+keypair                              |        400 |          3.009 |        7521.767 |   2862.162 |                   7521604 |    2862098
+sign                                 |         17 |          3.036 |      178598.059 |  29930.188 |                 178597798 |   29930513
+verify                               |        275 |          3.009 |       10942.876 |   4510.493 |                  10942718 |    4510456
+Ended at 2026-12-29 19:37:02
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 19:37:02
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+SLH_DSA_PURE_SHAKE_128F              |            |                |                 |            |                           |           
+keypair                              |        397 |          3.001 |        7559.166 |   2987.836 |                   7559030 |    2987799
+sign                                 |         17 |          3.129 |      184077.294 |  31251.203 |                 184077252 |   31251117
+verify                               |        285 |          3.011 |       10563.344 |   4461.947 |                  10563214 |    4461883
+Ended at 2026-12-29 19:37:11
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 19:37:11
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+SLH_DSA_PURE_SHAKE_128F              |            |                |                 |            |                           |           
+keypair                              |        408 |          3.005 |        7364.287 |   2715.136 |                   7364172 |    2715091
+sign                                 |         17 |          3.018 |      177504.294 |  27823.704 |                 177504000 |   27823571
+verify                               |        281 |          3.002 |       10682.142 |   4457.909 |                  10682011 |    4457882
+Ended at 2026-12-29 19:37:20
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 19:37:20
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+SLH_DSA_PURE_SHAKE_128F              |            |                |                 |            |                           |           
+keypair                              |        400 |          3.000 |        7500.090 |   2963.501 |                   7499951 |    2963460
+sign                                 |         18 |          3.182 |      176805.111 |  28925.520 |                 176804964 |   28925477
+verify                               |        279 |          3.002 |       10758.480 |   4239.931 |                  10758379 |    4239868
+Ended at 2026-12-29 19:37:29
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 19:37:29
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+SLH_DSA_PURE_SHAKE_128F              |            |                |                 |            |                           |           
+keypair                              |        407 |          3.004 |        7379.631 |   2699.735 |                   7379481 |    2699727
+sign                                 |         16 |          3.002 |      187617.000 |  31051.315 |                 187616880 |   31051214
+verify                               |        304 |          3.004 |        9880.563 |   3662.376 |                   9880476 |    3662328
+Ended at 2026-12-29 19:37:38

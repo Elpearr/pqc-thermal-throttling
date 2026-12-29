@@ -1,0 +1,20 @@
+# Ignore everything at the top level except what belongs in the repo.
+# (Keeps the SD card backup and the video files off GitHub.)
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/_code/
+!/_data/
+!/_graphs/
+
+# too big for GitHub: every single timing, and the 100-a-second power logs
+bench_ops.csv
+log_FNB58_*.csv
+
+# pilots, tests, and practice runs, not used in the results
+/_data/tests/
+
+# clutter
+__pycache__/
+.vscode/

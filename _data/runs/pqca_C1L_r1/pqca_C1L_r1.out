@@ -1,0 +1,8 @@
+nohup: ignoring input
+00:04:04 starting pqca_C1L_r1 (load=True, lockMHz=None)
+00:04:08 cooling down to under 45 C
+00:04:08 idle marker (60 s)
+00:05:10 background load running on cores 0-2
+00:05:10 pqcbench running for 2400 s
+00:45:17 pqcbench finished, exit code 0
+00:45:17 done - logs in /home/elpear/yste/logs/pqca_C1L_r1

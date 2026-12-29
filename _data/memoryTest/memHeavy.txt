@@ -1,0 +1,14 @@
+# started on Tue Dec 29 18:29:20 2026
+
+
+ Performance counter stats for 'taskset -c 3 stress-ng --stream 1 -t 9s' (5 runs):
+
+    16,243,371,025      cycles                                                                  ( +-  0.02% )
+     5,771,851,546      r08                                                                     ( +-  1.22% )
+     3,532,631,927      r04                                                                     ( +-  1.23% )
+        20,515,260      r03                                                                     ( +-  1.30% )
+     1,201,807,090      r16                                                                     ( +-  1.23% )
+       324,921,852      r17                                                                     ( +-  1.23% )
+
+            9.0508 +- 0.0197 seconds time elapsed  ( +-  0.22% )
+

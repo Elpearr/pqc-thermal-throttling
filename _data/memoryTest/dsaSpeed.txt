@@ -1,0 +1,115 @@
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 18:27:49
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-DSA-65                            |            |                |                 |            |                           |           
+keypair                              |      11807 |          3.000 |         254.104 |      3.213 |                    254021 |       3176
+sign                                 |       4979 |          3.001 |         602.742 |    339.662 |                    602665 |     339663
+verify                               |      12867 |          3.000 |         233.163 |      2.425 |                    233077 |       2383
+Ended at 2026-12-29 18:27:58
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 18:27:58
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-DSA-65                            |            |                |                 |            |                           |           
+keypair                              |      11817 |          3.000 |         253.884 |      3.151 |                    253798 |       3110
+sign                                 |       4906 |          3.001 |         611.624 |    345.848 |                    611544 |     345840
+verify                               |      12972 |          3.000 |         231.268 |      2.434 |                    231176 |       2399
+Ended at 2026-12-29 18:28:07
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 18:28:07
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-DSA-65                            |            |                |                 |            |                           |           
+keypair                              |      11832 |          3.000 |         253.570 |      3.286 |                    253480 |       3254
+sign                                 |       4938 |          3.001 |         607.708 |    337.846 |                    607622 |     337852
+verify                               |      13002 |          3.000 |         230.742 |      2.619 |                    230651 |       2580
+Ended at 2026-12-29 18:28:16
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 18:28:16
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-DSA-65                            |            |                |                 |            |                           |           
+keypair                              |      11876 |          3.000 |         252.623 |      3.235 |                    252533 |       3210
+sign                                 |       5039 |          3.001 |         595.638 |    324.474 |                    595559 |     324479
+verify                               |      13036 |          3.000 |         230.146 |      2.437 |                    230060 |       2397
+Ended at 2026-12-29 18:28:25
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 18:28:25
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-DSA-65                            |            |                |                 |            |                           |           
+keypair                              |      11836 |          3.000 |         253.469 |      3.384 |                    253374 |       3351
+sign                                 |       4863 |          3.002 |         617.269 |    350.985 |                    617186 |     350971
+verify                               |      13027 |          3.000 |         230.307 |      2.536 |                    230215 |       2502
+Ended at 2026-12-29 18:28:34

@@ -1,0 +1,115 @@
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 19:06:57
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |      44738 |          3.000 |          67.057 |     19.411 |                     66942 |      19402
+encaps                               |      41430 |          3.000 |          72.411 |    103.076 |                     72309 |     103074
+decaps                               |      39412 |          3.000 |          76.119 |      1.674 |                     76031 |       1606
+Ended at 2026-12-29 19:07:06
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 19:07:06
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |      44060 |          3.000 |          68.090 |     20.910 |                     67971 |      20901
+encaps                               |      40263 |          3.000 |          74.512 |    180.854 |                     74403 |     180856
+decaps                               |      38810 |          3.000 |          77.300 |      2.420 |                     77208 |       2390
+Ended at 2026-12-29 19:07:15
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 19:07:15
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |      43395 |          3.000 |          69.132 |     21.685 |                     69043 |      21673
+encaps                               |      39557 |          3.000 |          75.841 |    174.246 |                     75749 |     174245
+decaps                               |      38515 |          3.000 |          77.893 |      2.776 |                     77803 |       2747
+Ended at 2026-12-29 19:07:24
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 19:07:24
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |      42974 |          3.000 |          69.811 |     21.280 |                     69720 |      21271
+encaps                               |      40675 |          3.000 |          73.755 |      2.469 |                     73666 |       2426
+decaps                               |      38198 |          3.000 |          78.540 |     56.475 |                     78448 |      56471
+Ended at 2026-12-29 19:07:33
+Configuration info
+==================
+Target platform:  aarch64-Linux-6.18.50+rpt-rpi-v8
+Compiler:         gcc (14.2.0)
+Compile options:  [-march=armv8-a+crypto;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.16.0 (major: 0, minor: 16, patch: 0)
+Git commit:       4778aa5044bf119c30df54219fa89357080af27f
+OpenSSL enabled:  Yes (OpenSSL 3.5.7 9 Jun 2026)
+AES:              OpenSSL
+SHA-2:            OpenSSL
+SHA-3:            C
+OQS build flags:  BUILD_SHARED_LIBS OQS_DIST_BUILD OQS_LIBJADE_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release 
+CPU exts active:  NEON
+Speed test
+==========
+Started at 2026-12-29 19:07:33
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | High-prec time (ns): mean | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-KEM-768                           |            |                |                 |            |                           |           
+keygen                               |      43331 |          3.000 |          69.236 |     20.913 |                     69143 |      20903
+encaps                               |      40392 |          3.000 |          74.273 |      2.274 |                     74180 |       2247
+decaps                               |      38009 |          3.000 |          78.929 |     56.578 |                     78836 |      56577
+Ended at 2026-12-29 19:07:42

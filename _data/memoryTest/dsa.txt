@@ -1,0 +1,14 @@
+# started on Tue Dec 29 18:27:49 2026
+
+
+ Performance counter stats for 'taskset -c 3 /home/elpear/liboqs/build/tests/speed_sig ML-DSA-65' (5 runs):
+
+    16,224,224,278      cycles                                                                  ( +-  0.01% )
+    28,256,822,548      r08                                                                     ( +-  0.14% )
+     6,519,064,605      r04                                                                     ( +-  0.13% )
+        55,885,876      r03                                                                     ( +-  2.83% )
+       194,295,202      r16                                                                     ( +-  2.25% )
+           102,317      r17                                                                     ( +-  1.32% )
+
+           9.01838 +- 0.00116 seconds time elapsed  ( +-  0.01% )
+

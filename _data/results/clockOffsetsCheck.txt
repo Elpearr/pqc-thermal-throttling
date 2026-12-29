@@ -1,0 +1,16 @@
+pqca_C1L_r1      whole-run -2.73 | per-gap median -2.70, spread (IQR) 0.00, gaps within 0.3 s of median: 12/12
+pqca_C1_r1       whole-run -2.62 | per-gap median -2.65, spread (IQR) 0.05, gaps within 0.3 s of median: 12/12
+pqca_C2L_r1      whole-run -3.17 | per-gap median -3.15, spread (IQR) 0.53, gaps within 0.3 s of median: 8/12
+pqca_C3L_r1      whole-run -3.17 | per-gap median -2.97, spread (IQR) 0.21, gaps within 0.3 s of median: 10/12
+pqca_LK1500L_r1  whole-run -3.21 | per-gap median -3.20, spread (IQR) 0.05, gaps within 0.3 s of median: 12/12
+pqca_LK1500_r1   whole-run -2.72 | per-gap median -2.70, spread (IQR) 0.05, gaps within 0.3 s of median: 12/12
+pqcb_C1L_r1      whole-run -2.14 | per-gap median -2.15, spread (IQR) 0.05, gaps within 0.3 s of median: 12/12
+pqcb_C1L_r2      whole-run -0.05 | per-gap median -0.02, spread (IQR) 0.05, gaps within 0.3 s of median: 12/12
+pqcb_C1_r1       whole-run -0.22 | per-gap median -0.25, spread (IQR) 0.05, gaps within 0.3 s of median: 12/12
+pqcb_C1_r2       whole-run -0.04 | per-gap median -0.02, spread (IQR) 0.05, gaps within 0.3 s of median: 12/12
+pqcb_C2L_r1      whole-run -2.29 | per-gap median -2.30, spread (IQR) 0.05, gaps within 0.3 s of median: 11/12
+pqcb_C2L_r2      whole-run -0.06 | per-gap median -0.05, spread (IQR) 0.00, gaps within 0.3 s of median: 12/12
+pqcb_C3L_r1      whole-run -7.96 | per-gap median -7.77, spread (IQR) 0.80, gaps within 0.3 s of median: 8/12
+pqcb_C3L_r2      whole-run -2.16 | per-gap median -2.10, spread (IQR) 0.19, gaps within 0.3 s of median: 10/12
+pqcb_LK1500L_r1  whole-run -0.12 | per-gap median -0.12, spread (IQR) 0.05, gaps within 0.3 s of median: 12/12
+pqcb_LK1500_r1   whole-run -2.01 | per-gap median -2.00, spread (IQR) 0.01, gaps within 0.3 s of median: 12/12

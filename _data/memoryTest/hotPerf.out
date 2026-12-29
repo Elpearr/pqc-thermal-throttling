@@ -1,0 +1,7 @@
+stress-ng: info:  [1091] setting to a 30 mins run per stressor
+stress-ng: info:  [1091] dispatching hogs: 3 cpu
+stress-ng: info:  [1091] skipped: 0
+stress-ng: info:  [1091] passed: 3: cpu (3)
+stress-ng: info:  [1091] failed: 0
+stress-ng: info:  [1091] metrics untrustworthy: 0
+stress-ng: info:  [1091] successful run completed in 22 mins, 15.95 secs

@@ -1,0 +1,9 @@
+nohup: ignoring input
+17:29:41 starting pqca_LK1500L_r1 (load=True, lockMHz=1500)
+17:29:44 clock locked at 1500 MHz
+17:29:44 cooling down to under 45 C
+17:29:54 idle marker (60 s)
+17:30:56 background load running on cores 0-2
+17:30:56 pqcbench running for 2400 s
+18:10:57 pqcbench finished, exit code 0
+18:10:58 done - logs in /home/elpear/yste/logs/pqca_LK1500L_r1

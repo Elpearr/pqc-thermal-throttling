@@ -1,0 +1,6 @@
+liboqs 0.16.0 | ML-KEM-768, ML-DSA-65, SLH_DSA_PURE_SHAKE_128F | duration 2400 s, block 5.0 s, seed 1 | idle gap 10.0 s every 12 cycles
+stopped after 465 blocks (12 idle gaps), 2401.0 s
+ML-KEM-768                 n=2922019   mean us:       80.9       85.6       91.5
+ML-DSA-65                  n=576237    mean us:      301.6      722.2      276.8
+SLH_DSA_PURE_SHAKE_128F    n=4227      mean us:     6936.8   163347.5     9662.7
+failures: 0
