@@ -4,8 +4,6 @@ How does overheating change the speed and energy use of post-quantum algorithms 
 
 This is my project for the Stripe Young Scientist & Technology Exhibition 2027 (Senior Technology, stand 1305). I ran ML-KEM-768, ML-DSA-65, and SLH-DSA-SHAKE-128f on two Raspberry Pi 4B boards, in four heat setups and two locked-clock controls.
 
-Callum Farrell, Stratford College
-
 ## What I found
 
 - In the hottest setup, all three algorithms took 24–27% longer.
