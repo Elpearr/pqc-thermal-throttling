@@ -28,14 +28,14 @@ This is my project for the Stripe Young Scientist & Technology Exhibition 2027 (
 
 | Step | Folder | What it does | Who wrote it |
 |---|---|---|---|
-| 1 | `1_pi` | Runs on the Pi. `runScript.py` starts a run, `pqcbench.c` times the algorithms, `loggingv2.py` logs temperature and clock speed, and `hotPerf.sh` and `hotPerf2.sh` are the hot memory tests | `loggingv2.py`: me, with help from Claude. `runScript.py`: both of us. `pqcbench.c` and `hotPerf*.sh`: Claude |
-| 2 | `2_meter` | Runs on the laptop. Logs the USB power meter | Both of us, using the protocol from [baryluk's logger](https://github.com/baryluk/fnirsi-usb-power-data-logger) |
+| 1 | `1_pi` | Runs on the Pi. `runScript.py` starts a run, `pqcbench.c` times the algorithms, `loggingv2.py` logs temperature and clock speed, and `hotPerf.sh` and `hotPerf2.sh` are the hot memory tests | `loggingv2.py` and `runScript.py`: me, with help from Claude. `pqcbench.c` and `hotPerf*.sh`: Claude |
+| 2 | `2_meter` | Runs on the laptop. Logs the USB power meter | Me + Claude, using the protocol from [baryluk's logger](https://github.com/baryluk/fnirsi-usb-power-data-logger) |
 | 3 | `3_prep` | Matches each run to its power log, and works out how far apart the two clocks were | Claude |
-| 4 | `4_analysis` | Works out speed, energy, and slowdown | Me, with help from Claude |
+| 4 | `4_analysis` | Works out speed, energy, and slowdown | Me (with help from Claude) |
 | 5 | `5_graphs` | Draws the graphs | Claude |
 | | `old` | Early versions, kept for the record | Me |
 
-Claude is an AI tool made by Anthropic. My report book has the full declaration of how I used it.
+My report book contains the full declaration of how I used Claude (an AI tool by Anthropic).
 
 ## Remaking the graphs
 
@@ -48,4 +48,4 @@ python _code/5_graphs/graphClock.py
 python _code/5_graphs/graphEnergy.py
 ```
 
-`slowdown.py` and `prediction.py` in `_code/4_analysis` also work straight from this repo. `speed.py`, `energy.py`, and everything in `3_prep` need the full raw files, which are too big for GitHub.
+`slowdown.py` and `prediction.py` in `_code/4_analysis` also work straight from this repo. `speed.py`, `energy.py`, and everything in `3_prep` need the full raw files, which are too big for GitHub. Sorry! 😣
