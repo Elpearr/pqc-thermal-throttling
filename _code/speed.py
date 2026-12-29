@@ -1,7 +1,7 @@
 import pandas as pd
 from pathlib import Path
 
-# this file
+# data folder
 dataDir = Path(__file__).parent.parent / "_data"
 
 def getSpeedSummary(runName):
@@ -12,7 +12,7 @@ def getSpeedSummary(runName):
     blocks = pd.read_csv(runDir / "bench_blocks.csv")
     ops = pd.read_csv(runDir / "bench_ops.csv")
 
-    # print run name and whether no. operations and total iterations match
+    # print run name and whether num operations and total iterations match
     print(runName)
     opsRows = len(ops)
     totalIterations = blocks["iterations"].sum()
@@ -52,5 +52,5 @@ for runName in runNames:
 
 allMedians = pd.concat(results)
 print(allMedians)
-print(f"Num medians: {len(allMedians)}")
+print(f"Num rows medians: {len(allMedians)}")
 allMedians.to_csv(dataDir / "speedSummary.csv")
