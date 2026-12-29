@@ -32,7 +32,7 @@ This is my project for the Stripe Young Scientist & Technology Exhibition 2027 (
 | 2 | `2_meter` | Runs on the laptop. Logs the USB power meter | Me + Claude, using the protocol from [baryluk's logger](https://github.com/baryluk/fnirsi-usb-power-data-logger) |
 | 3 | `3_prep` | Matches each run to its power log, and works out how far apart the two clocks were | Claude |
 | 4 | `4_analysis` | Works out speed, energy, and slowdown | Me (with help from Claude) |
-| 5 | `5_graphs` | Draws the graphs | Claude |
+| 5 | `5_graphs` | Draws the graphs | Drafted by me, finalised by Claude |
 | | `old` | Early versions, kept for the record | Me |
 
 My report book contains the full declaration of how I used Claude (an AI tool by Anthropic).
